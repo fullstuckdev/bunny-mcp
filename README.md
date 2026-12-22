@@ -2,7 +2,7 @@
 
 Custom MCP server for Bunny.net APIs — Stream/Video, Storage, CDN Pull Zones, and DNS.
 
-## Tools (35 total)
+## Tools (37 total)
 
 ### Stream/Video API (13 tools)
 - `stream_list_videos` — List videos in a library
@@ -37,7 +37,7 @@ Custom MCP server for Bunny.net APIs — Stream/Video, Storage, CDN Pull Zones, 
 - `cdn_add_blocked_referer` — Add blocked referer
 - `cdn_remove_blocked_referer` — Remove blocked referer
 
-### DNS API (8 tools)
+### DNS API (10 tools)
 - `dns_list_zones` — List DNS zones
 - `dns_get_zone` — Get zone details
 - `dns_create_zone` — Create DNS zone
@@ -54,7 +54,8 @@ Custom MCP server for Bunny.net APIs — Stream/Video, Storage, CDN Pull Zones, 
 ### 1. Build
 
 ```bash
-cd /Volumes/taufik/Kerjaan/custom-MCP/bunny-mcp
+git clone https://github.com/fullstuckdev/bunny-mcp.git
+cd bunny-mcp
 npm install
 npm run build
 ```
@@ -68,7 +69,7 @@ Add to `~/.claude/settings.json`:
   "mcpServers": {
     "bunny": {
       "command": "node",
-      "args": ["/Volumes/taufik/Kerjaan/custom-MCP/bunny-mcp/dist/index.js"],
+      "args": ["/absolute/path/to/bunny-mcp/dist/index.js"],
       "env": {
         "BUNNY_API_KEY": "your-account-api-key",
         "BUNNY_STREAM_API_KEY": "your-stream-library-api-key"
